@@ -5,7 +5,7 @@ Franse borden en kentekens, blauwe straatnaamborden met een groene rand, politie
 
 [![Gebruik dit land](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-fr)
 
-Versie 1.0.0, 3 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.0.1, 3 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -50,7 +50,7 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 French road signs and number plates, blue street names with a green border, police and ambulance.
 
-Version 1.0.0, 3 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.0.1, 3 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 

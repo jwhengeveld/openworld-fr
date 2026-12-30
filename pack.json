@@ -9,9 +9,9 @@
   "beschrijvingen": {
     "en": "French road signs and number plates, blue street names with a green border, police and ambulance."
   },
-  "versie": "1.0.0",
+  "versie": "1.0.1",
   "engineMin": "2.6.0",
-  "engineMax": "2.6.0",
+  "engineMax": "2.6.2",
   "maker": {
     "naam": "jwhengeveld"
   },
