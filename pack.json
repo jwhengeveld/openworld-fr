@@ -1,0 +1,40 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/pack-2.schema.json",
+  "formaat": 2,
+  "soort": "land",
+  "id": "land-fr",
+  "naam": "Frankrijk",
+  "regio": "FR",
+  "beschrijving": "Franse borden en kentekens, blauwe straatnaamborden met een groene rand, politie en ambulance.",
+  "beschrijvingen": {
+    "en": "French road signs and number plates, blue street names with a green border, police and ambulance."
+  },
+  "versie": "1.0.0",
+  "engineMin": "2.6.0",
+  "engineMax": "2.6.0",
+  "maker": {
+    "naam": "jwhengeveld"
+  },
+  "repository": "https://github.com/jwhengeveld/openworld-fr",
+  "licentie": {
+    "gegevens": "zie bronvermelding",
+    "code": "zie LICENSE",
+    "beelden": "zie LICENSE"
+  },
+  "bronvermelding": [
+    "Borden, strepen en kentekens: zelf getekend"
+  ],
+  "code": {
+    "ingang": [
+      "land.js",
+      "bronnen.js"
+    ]
+  },
+  "extra": {},
+  "aantalBestanden": 2,
+  "totaalBytes": 3263,
+  "bestanden": [
+    { "pad": "bronnen.js", "grootte": 1573, "hash": "35db3b6db1b8b6a910abdcdcb929191e33a0f582ea4fdead56febd0d69734521" },
+    { "pad": "land.js", "grootte": 1690, "hash": "1ede7e9d98ce92a8d7db83d2418e8fdfb691a056c309c4c22b1320dbd27c3021" }
+  ]
+}
