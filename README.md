@@ -1,11 +1,11 @@
 <!-- gemaakt met uitgeven; haal deze regel weg als je het zelf wilt bijhouden -->
 # Frankrijk
 
-Franse borden en kentekens, blauwe straatnaamborden met een groene rand, politie en ambulance.
+Franse borden met sauf, kentekens met dubbele blauwe strook, blauw-groene straatnaamborden, kalksteengevels, Autoroute-stijl en SNCF-kleuren.
 
 [![Gebruik dit land](knop.svg)](https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-fr)
 
-Versie 1.0.1, 3 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Versie 1.1.0, 5 kB. Gemaakt door jwhengeveld voor de [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ## Spelen
 
@@ -21,7 +21,7 @@ In `pack.json` staat van elk bestand de grootte en een controlegetal (SHA-256). 
 
 Staat er in `pack.json` een hoger nummer bij `versie`, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.
 
-`engineMin` (hier 2.6.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
+`engineMin` (hier 2.9.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.
 
 Iedereen kan dit pakket toevoegen door in het spel `jwhengeveld/openworld-fr` in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in `aanbod.json` van de engine zet.
 
@@ -36,7 +36,7 @@ Meer hierover: [het formaat van een pakket](https://github.com/jwhengeveld/openw
 
 ## Bronnen en licentie
 
-- Borden, strepen en kentekens: zelf getekend
+- Borden, strepen, gevelpalet en kentekens: zelf getekend / openbaar
 
 - gegevens: zie bronvermelding
 - code: zie LICENSE
@@ -48,9 +48,9 @@ Zie ook `LICENSE`. Kaartgegevens houden de licentie van hun bron.
 
 ## English
 
-French road signs and number plates, blue street names with a green border, police and ambulance.
+French road signs, SIV number plates, blue-and-green street name signs, Police Nationale, limestone facades, Autoroute style and SNCF train liveries.
 
-Version 1.0.1, 3 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
+Version 1.1.0, 5 kB. Made by jwhengeveld for the [Openworld Engine](https://github.com/jwhengeveld/openworld-engine).
 
 ### Playing
 

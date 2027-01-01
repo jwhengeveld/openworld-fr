@@ -5,13 +5,13 @@
   "id": "land-fr",
   "naam": "Frankrijk",
   "regio": "FR",
-  "beschrijving": "Franse borden en kentekens, blauwe straatnaamborden met een groene rand, politie en ambulance.",
+  "beschrijving": "Franse borden met sauf, kentekens met dubbele blauwe strook, blauw-groene straatnaamborden, kalksteengevels, Autoroute-stijl en SNCF-kleuren.",
   "beschrijvingen": {
-    "en": "French road signs and number plates, blue street names with a green border, police and ambulance."
+    "en": "French road signs, SIV number plates, blue-and-green street name signs, Police Nationale, limestone facades, Autoroute style and SNCF train liveries."
   },
-  "versie": "1.0.1",
-  "engineMin": "2.6.0",
-  "engineMax": "2.6.2",
+  "versie": "1.1.0",
+  "engineMin": "2.9.0",
+  "engineMax": "2.9.0",
   "maker": {
     "naam": "jwhengeveld"
   },
@@ -22,7 +22,7 @@
     "beelden": "zie LICENSE"
   },
   "bronvermelding": [
-    "Borden, strepen en kentekens: zelf getekend"
+    "Borden, strepen, gevelpalet en kentekens: zelf getekend / openbaar"
   ],
   "code": {
     "ingang": [
@@ -31,10 +31,19 @@
     ]
   },
   "extra": {},
-  "aantalBestanden": 2,
-  "totaalBytes": 3263,
+  "aantalBestanden": 11,
+  "totaalBytes": 5417,
   "bestanden": [
+    { "pad": "ambulance.js", "grootte": 115, "hash": "a4456cc958a0a8303dca1523cf937050baadb5247b5632fcd1a9450c91642c4b" },
+    { "pad": "automix.js", "grootte": 261, "hash": "8630cde4d9f48b5034b331a72e1bd6631e1d90b5c2760a7aa651a742966ed38c" },
+    { "pad": "borden.js", "grootte": 1119, "hash": "5187657431085ae13dff850761ec31a815f71652cb784a06c572cd293682c13b" },
     { "pad": "bronnen.js", "grootte": 1573, "hash": "35db3b6db1b8b6a910abdcdcb929191e33a0f582ea4fdead56febd0d69734521" },
-    { "pad": "land.js", "grootte": 1690, "hash": "1ede7e9d98ce92a8d7db83d2418e8fdfb691a056c309c4c22b1320dbd27c3021" }
+    { "pad": "gevels.js", "grootte": 347, "hash": "0f60470a5f8874423eb47e1728060fcc1c2772c9835363ce0e8ab78234ceeece" },
+    { "pad": "kenteken.js", "grootte": 122, "hash": "bfccd29309f002246c9115e97ff7b816fa07e21db1572f5c25bb1beaa575d168" },
+    { "pad": "land.js", "grootte": 762, "hash": "ffed4b8f59f00bde0a27aa090dd00788bd527dcc926e8959523460809e946e8f" },
+    { "pad": "modellen.js", "grootte": 273, "hash": "d045e0a7fda0d55f99642f8379fbd0266e26a39309650e5eedddb51453da7c48" },
+    { "pad": "politie.js", "grootte": 96, "hash": "76bc0150d04c3dba4494a8a054467bee9ac0bee44580049c24c1ddbe7cacc1aa" },
+    { "pad": "snelwegen.js", "grootte": 332, "hash": "8bb748f52874f7f69b4787bc281f7f74bde4c2e5df9a2ecd6b058f5b5359a3ed" },
+    { "pad": "treinen.js", "grootte": 417, "hash": "d9f83b9fda7268597e052ffa14d62d5b264bcdbfe86a0783ed551a73a137da21" }
   ]
 }
